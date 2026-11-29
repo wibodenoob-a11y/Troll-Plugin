@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "troll:flash.png",
+      "ascent": 64,
+      "height": 128,
+      "chars": [
+        "\ue001"
+      ]
+    }
+  ]
+}

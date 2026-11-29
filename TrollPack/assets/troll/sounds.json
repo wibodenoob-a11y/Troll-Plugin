@@ -1,0 +1,10 @@
+{
+  "jumpscare": {
+    "sounds": [
+      {
+        "name": "troll:jumpscare",
+        "stream": false
+      }
+    ]
+  }
+}
